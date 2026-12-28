@@ -48,6 +48,7 @@ a{color:inherit;text-underline-offset:3px}
 .blocos .on{background:var(--rosa);border-color:var(--rosa)}
 .claras>div{border-color:var(--vin)}
 .claras h3{color:var(--vin)}
+.claras .apoio{color:var(--vin)}
 .claras .num{font-size:clamp(28px,2.7vw,36px)}
 .quem{font-size:15.5px;margin-top:36px;opacity:.92}
 .passos{list-style:none;padding:0}
