@@ -2,198 +2,229 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Leonardo Canuto | Product builder</title>
-<meta name="description" content="Portfólio de Leonardo Canuto: produtos digitais, IA aplicada, automação e liderança de projetos para governo, saúde e grandes empresas.">
+<meta name="description" content="A história de Leonardo Canuto em slides: produtos digitais, IA aplicada, consultoria e liderança para governo, saúde, varejo e grandes empresas.">
 <link rel="canonical" href="https://leonardocjr.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://leonardocjr.github.io/">
 <meta property="og:title" content="Leonardo Canuto | Product builder">
-<meta property="og:description" content="Produtos digitais, IA aplicada, automação e liderança de projetos.">
+<meta property="og:description" content="Uma história em slides sobre produtos digitais, IA aplicada e liderança de projetos.">
 <meta property="og:image" content="https://leonardocjr.github.io/compartilhar.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffe3dc">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d6670'/%3E%3Cpath d='M10 7v17h13' stroke='%23ffe3dc' stroke-width='5' fill='none'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="estilo.css">
+<link rel="preload" href="franklin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="historia.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
-<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<body data-cor="rosa">
 
-<header class="topo">
+<header class="lado">
 <a class="nome" href="#inicio">Leonardo Canuto</a>
-<nav aria-label="Seções"><a href="#resultados">Resultados</a><a href="#trajetoria">Trajetória</a><a href="#ia">IA no dia a dia</a><a href="#pesquisa">Pesquisa</a></nav>
+<button class="abre" id="abre" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav id="menu" aria-label="Momentos da história"><ol id="momentos"></ol>
+<p class="extra"><a href="leonardo-canuto-resumo.pdf">Resumo em PDF</a><a href="https://www.linkedin.com/in/leonardo-cjr/">LinkedIn</a><a href="https://github.com/leonardocjr">GitHub</a></p></nav>
 </header>
 
-<main id="conteudo">
-<section class="band hero" id="inicio">
-<div class="dentro">
-<div class="fala">
+<main id="palco">
+<canvas id="pontos" aria-hidden="true"></canvas>
+
+<section class="s" id="inicio" data-cor="rosa" data-cap="Início">
+<div class="t">
 <h1>Leonardo Canuto constrói produtos para operações complexas</h1>
 <p class="lead">Sou engenheiro de computação e lidero produtos digitais, com e sem IA, para governo, saúde e grandes empresas. Vou da decisão executiva ao detalhe da entrega.</p>
-<p class="acoes"><a class="bt" href="https://www.linkedin.com/in/leonardo-cjr/">LinkedIn</a><a class="bt vaz" href="https://github.com/leonardocjr">GitHub</a></p>
+<p class="acoes"><a class="bt" href="#hoje">Começar a história</a><a class="bt vaz" href="leonardo-canuto-resumo.pdf">Resumo em PDF</a></p>
 </div>
-<img src="leonardo.jpg" width="1000" height="940" alt="Leonardo Canuto, sorrindo, de camisa preta">
-</div>
+<figure class="p"><div class="campo" data-tipo="retrato"><img id="foto" src="leonardo.jpg" width="1000" height="940" alt="Leonardo Canuto, sorrindo, de camisa preta"></div></figure>
 </section>
 
-<section class="band vinho" id="resultados">
-<div class="dentro">
-<h2>Governo: sustentar, evoluir e inovar ao mesmo tempo</h2>
-<p class="lead">Lidero uma plataforma de tramitação de processos e documentos que não pode parar. O desafio é manter o serviço no ar, melhorar o que existe e ainda trazer o novo.</p>
-<div class="fases">
-<div><h3>Sustentação</h3>
-<b class="num">+1.500</b><p>servidores públicos usam todos os dias a plataforma de tramitação de processos.</p>
-<svg viewBox="0 0 600 60" aria-hidden="true"><defs><pattern id="p1" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3" fill="#ffe3dc"/></pattern></defs><rect width="600" height="60" fill="url(#p1)"/></svg>
-<p class="apoio">Contribuí para manter e renovar mais de R$ 25 milhões por ano em contratos públicos.</p></div>
-<div><h3>Evolução</h3>
-<b class="num">5 dias para 1</b><p>na implantação de um produto em um órgão público.</p>
-<div class="blocos" role="img" aria-label="Antes, 5 dias. Agora, 1 dia"><i></i><i></i><i></i><i></i><i class="on"></i></div>
-<p class="apoio">Foi o primeiro produto multi-tenant da empresa: um só sistema para vários órgãos, sem recomeçar a cada cliente.</p></div>
-<div><h3>Inovação com IA</h3>
-<b class="num">6 h para 30 min</b><p>na busca por informações em um processo de 1.700 páginas.</p>
-<div class="blocos" role="img" aria-label="Antes, 6 horas. Com IA, 30 minutos"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></div>
-<p class="apoio">Um assistente lê o processo e responde ao servidor. Caso relatado por um dos clientes.</p></div>
+<section class="s" id="hoje" data-cor="vinho" data-cap="Hoje">
+<div class="t">
+<p class="n"><b data-conta="1500">+1.500</b></p>
+<h2>servidores públicos usam todos os dias uma plataforma que eu lidero</h2>
+<p>É a plataforma de tramitação de processos e documentos de órgãos como PROCON/MS, Secretaria de Educação e Secretaria da Fazenda de Mato Grosso do Sul.</p>
 </div>
-<p class="quem">Quem usa a plataforma: PROCON/MS, Secretaria de Educação e Secretaria da Fazenda de Mato Grosso do Sul, entre outros.</p>
+<figure class="p"><div class="campo" data-n="1500"></div><figcaption>Cada ponto é um servidor público. São 1.500.</figcaption></figure>
+</section>
 
-<article class="prod">
-<div>
-<h3>Plataforma de Atendimento Inteligente</h3>
-<p class="tipo">Governo, WhatsApp com IA</p>
-<p>O próximo passo é levar a IA para o contato com o cidadão. Ela é preparada para responder só com conteúdo oficial do órgão e passar a conversa para uma pessoa quando não souber ou não puder decidir.</p>
+<section class="s" id="comeco" data-cor="claro" data-cap="2019, o primeiro bot">
+<div class="t">
+<h2>Tudo começou com um ponto só: um bot</h2>
+<p>Em 2019, ainda no ensino médio, fiz um bot de Discord que tentava conversar como gente, antes de os modelos de linguagem ficarem populares.</p>
+<p>Aprendi sozinho, e continuo assim: estudo o problema, construo e testo.</p>
+<p><a href="https://github.com/leonardocjr/pug-fofo">Ver o código do bot</a></p>
+</div>
+<figure class="p"><div class="campo" data-tipo="bot"><span class="olhos" aria-hidden="true"><i></i><i></i></span></div></figure>
+</section>
+
+<section class="s" id="consultoria" data-cor="rosa" data-cap="Consultoria">
+<div class="t">
+<h2>Na consultoria, aprendi a partir do problema do cliente</h2>
+<p class="n"><b data-conta="40">40%</b><span>menos tempo para integrar novos colaboradores, cerca de 200 por ano</span></p>
+<p>Redesenhei e automatizei processos de RH, vendas, marketing e suprimentos para L’Oréal, AES Brasil e Afya.</p>
+</div>
+<figure class="p"><div class="campo" data-n="100" data-on="60"></div><figcaption>100 pontos são o tempo de antes. Os 60 cheios são o tempo de depois.</figcaption></figure>
+</section>
+
+<section class="s" id="pessoas" data-cor="rosa" data-cap="Consultoria">
+<div class="t">
+<h2>Solução boa é a que a equipe usa</h2>
+<p>Na L’Oréal, trabalhei ao lado do time, em um projeto presencial de transformação digital, e treinei mais de 60 pessoas.</p>
+<p>Depois, em dados e inovação para varejo, energia e fintechs, um método único para avaliar e testar ideias cortou em <strong>30% o tempo da ideia ao piloto</strong>.</p>
+</div>
+<figure class="p grupos" data-mesma>
+<div><div class="campo" data-n="60"></div><p><b>+60</b> pessoas treinadas na L’Oréal</p></div>
+<div><div class="campo" data-n="100"></div><p><b>+100</b> executivos em dois eventos com o Google</p></div>
+</figure>
+</section>
+
+<section class="s" id="farmacias" data-cor="petroleo" data-cap="Saúde e varejo">
+<div class="t">
+<p class="n"><b data-conta="600">+600</b></p>
+<h2>empresas do varejo farmacêutico em um só sistema</h2>
+<p>Fui Product Owner da Pedbot, uma plataforma multi-tenant de atendimento e vendas. Cada empresa tem seu catálogo, estoque e regras, com integrações de CRM e vendas.</p>
+<p class="mini">Projetos com Grupo DPSP, Venâncio, Indiana, Aché e Boehringer Ingelheim.</p>
+</div>
+<figure class="p"><div class="campo" data-n="600"></div><figcaption>Cada ponto é uma empresa conectada. São 600.</figcaption></figure>
+</section>
+
+<section class="s" id="teste" data-cor="petroleo" data-cap="Saúde e varejo">
+<div class="t">
+<h2>A IA vende mais? Um teste A/B respondeu</h2>
+<p class="n"><b data-conta="65">+65%</b><span>de conversão em vendas no WhatsApp</span></p>
+<ol class="passos">
+<li><b>Validar.</b> Antes de construir, uma pessoa respondeu como se fosse a IA.</li>
+<li><b>Comparar.</b> A conversa com IA foi medida contra o atendimento anterior.</li>
+<li><b>Ampliar.</b> A IA virou produto para vendas e atendimento, com recomendação de itens e leitura de receitas por foto.</li>
+</ol>
+</div>
+<figure class="p linhas" data-mesma>
+<div><p>Sem IA <b>100</b></p><div class="campo" data-n="100"></div></div>
+<div><p>Com IA <b>165</b></p><div class="campo" data-n="165"></div></div>
+<figcaption>Em proporção: para cada 100 vendas sem IA, foram 165 com IA.</figcaption>
+</figure>
+</section>
+
+<section class="s" id="governo" data-cor="vinho" data-cap="Governo">
+<div class="t">
+<h2>No governo, é preciso sustentar e evoluir ao mesmo tempo</h2>
+<p class="n"><b>5&nbsp;dias para&nbsp;1</b><span>na implantação de um produto em um órgão público</span></p>
+<p>Foi o primeiro produto multi-tenant da empresa: um só sistema para vários órgãos, sem recomeçar a cada cliente.</p>
+<p>Na sustentação, contribuí para manter e renovar mais de <strong>R$ 25 milhões por ano</strong> em contratos públicos.</p>
+</div>
+<figure class="p dias">
+<div class="campo" data-cols="4" data-fica="0"></div><div class="campo" data-cols="4" data-fica="0"></div><div class="campo" data-cols="4" data-fica="0"></div><div class="campo" data-cols="4" data-fica="0"></div><div class="campo" data-cols="4"></div>
+<figcaption>Cada bloco é um dia de implantação. De cinco, ficou um.</figcaption>
+</figure>
+</section>
+
+<section class="s" id="inovacao" data-cor="vinho" data-cap="Governo">
+<div class="t">
+<h2>E inovar: a IA lê o processo e responde ao servidor</h2>
+<p class="n"><b>6&nbsp;h para 30&nbsp;min</b><span>na busca por informações em um processo de 1.700 páginas</span></p>
+<p>O servidor pergunta em linguagem comum e o assistente responde com base no próprio processo. O resultado é um caso relatado por um dos clientes.</p>
+</div>
+<figure class="p"><div class="campo" data-n="360" data-fica="30"></div><figcaption>Cada ponto é um minuto de busca. De 360, ficaram 30.</figcaption></figure>
+</section>
+
+<section class="s" id="atendimento" data-cor="vinho" data-cap="Governo">
+<div class="t">
+<h2>O próximo passo é levar a IA ao cidadão, no WhatsApp</h2>
+<p>A Plataforma de Atendimento Inteligente é preparada para responder só com conteúdo oficial do órgão e passar a conversa para uma pessoa quando não souber ou não puder decidir.</p>
 <p>Lidero a visão do produto, as provas de conceito e a implantação, com regras claras sobre o que a IA pode fazer.</p>
 </div>
-<figure class="conversa">
+<figure class="p conversa">
 <p class="ele">Onde vejo o andamento do meu pedido?</p>
 <p class="ia">Pelo número de protocolo, no portal do órgão. Quer que eu mostre o caminho?</p>
 <p class="ele">Preciso mudar uma informação do pedido.</p>
 <p class="ia">Isso quem resolve é a equipe. Já passei a conversa, com o resumo.</p>
-<figcaption>Conversa ilustrativa.</figcaption></figure>
-</article>
-</div>
+<figcaption>Conversa ilustrativa.</figcaption>
+</figure>
 </section>
 
-<section class="band petroleo" id="farmacias">
-<div class="dentro">
-<h2>Saúde e varejo: 65% mais conversão, provada em teste A/B</h2>
-<p class="lead">No varejo farmacêutico, fui Product Owner da Pedbot, uma plataforma multi-tenant que conecta mais de 600 empresas. Com a base pronta, a pergunta passou a ser: a IA vende mais?</p>
-<div class="prod sem">
-<ol class="passos">
-<li><h3>Conectar</h3><p>Mais de 600 empresas no mesmo sistema, cada uma com seu catálogo, estoque e regras, e com integrações de CRM e vendas.</p></li>
-<li><h3>Validar antes de construir</h3><p>Uma pessoa respondeu no WhatsApp como se fosse a IA. A conversa mostrou valor antes do investimento.</p></li>
-<li><h3>Comparar com teste A/B</h3><p>A conversa com IA foi medida contra o atendimento anterior. Resultado: 65% mais conversão em vendas.</p></li>
-<li><h3>Ampliar o que funcionou</h3><p>A IA conversacional virou produto para vendas e atendimento, com recomendação de itens e leitura de receitas por foto.</p></li>
-</ol>
-<div>
-<figure class="barras" role="img" aria-label="Conversão em vendas: índice 100 sem IA e 165 com IA">
-<div><span>Sem IA</span><i style="width:60.6%">100</i></div>
-<div><span>Com IA</span><i class="on" style="width:100%">165</i></div>
-<figcaption>Conversão de vendas no WhatsApp. O resultado sem IA é igual a 100.</figcaption></figure>
-<figure class="pontos"><svg viewBox="0 0 600 160" role="img" aria-label="600 pontos, um para cada empresa conectada"><defs><pattern id="p2" width="12" height="13.3333" patternUnits="userSpaceOnUse"><circle cx="6" cy="6.6" r="4" fill="#ffb8a8"/></pattern></defs><rect width="600" height="160" fill="url(#p2)"/></svg><figcaption>Cada ponto é uma empresa conectada. São 600.</figcaption></figure>
-</div>
-</div>
-<p class="quem">Projetos com Grupo DPSP, Venâncio, Indiana, Aché e Boehringer Ingelheim.</p>
-</div>
-</section>
-
-<section class="band rosa" id="empresas">
-<div class="dentro">
-<h2>Consultoria: do problema do cliente ao resultado medido</h2>
-<p class="lead">Antes de liderar produtos, atuei em projetos de consultoria em transformação digital, dados e inovação para grandes empresas. Ali aprendi a entrar em um negócio novo, entender o problema com quem vive a rotina e entregar uma solução que a equipe usa.</p>
-<div class="fases claras">
-<div><h3>Transformação digital</h3><b class="num">40% menos tempo</b><p>para integrar novos colaboradores, cerca de 200 por ano. Redesenhei e automatizei processos de RH, vendas, marketing e suprimentos.</p><p class="apoio">Clientes: L’Oréal, AES Brasil e Afya.</p></div>
-<div><h3>Capacitação de equipes</h3><b class="num">+60 treinados</b><p>em um projeto presencial, ao lado do time, para as pessoas usarem as novas ferramentas no trabalho.</p><p class="apoio">Cliente: L’Oréal.</p></div>
-<div><h3>Dados e inovação</h3><b class="num">30% menos tempo</b><p>da ideia ao piloto, com um método único para avaliar e testar oportunidades. Também reunimos mais de 100 executivos em dois eventos com o Google.</p><p class="apoio">Clientes de varejo, energia e fintechs.</p></div>
-</div>
-</div>
-</section>
-
-<section class="band" id="trajetoria">
-<div class="dentro">
-<h2>Comecei com um bot no Discord. Hoje lidero produtos de IA</h2>
-<p class="lead">Em 2019, ainda no ensino médio, fiz <a href="https://github.com/leonardocjr/pug-fofo">um bot que tentava conversar como gente</a>, antes de os modelos de linguagem ficarem populares. Aprendi sozinho, e continuo assim: estudo o problema, construo e testo. A formação técnica veio junto com o trabalho.</p>
-<div class="mapa" id="mapa"></div>
-</div>
-</section>
-
-<section class="band fina" id="lideranca">
-<div class="dentro">
+<section class="s" id="lideranca" data-cor="claro" data-cap="Liderança">
+<div class="t">
 <h2>Decido com a diretoria e entrego com o time</h2>
-<div class="dois">
-<div><h3>Visão executiva</h3><p>Levo novos negócios de IA da primeira hipótese à validação comercial e participo do comitê que decide investimentos. Trato produto como portfólio: o que manter, o que crescer e o que testar.</p></div>
-<div><h3>Condução tática</h3><p>Conecto contrato, prioridade e capacidade do time em um roadmap que se cumpre. Em 2024, alcancei 95% dos objetivos de inovação aberta com priorização por dados e experimentos curtos.</p></div>
+<h3>Visão executiva</h3>
+<p>Levo novos negócios de IA da primeira hipótese à validação comercial e participo do comitê que decide investimentos. Trato produto como portfólio: o que manter, o que crescer e o que testar.</p>
+<h3>Condução tática</h3>
+<p>Conecto contrato, prioridade e capacidade do time em um roadmap que se cumpre, com priorização por dados e experimentos curtos.</p>
 </div>
-</div>
+<figure class="p"><div class="campo" data-n="100" data-on="95"></div><figcaption><b>95%</b> dos objetivos de inovação aberta alcançados em 2024.</figcaption></figure>
 </section>
 
-<section class="band rosa" id="ia">
-<div class="dentro">
+<section class="s" id="ia" data-cor="rosa" data-cap="IA no dia a dia">
+<div class="t">
 <h2>Uso IA para o produto andar mais rápido, com revisão humana</h2>
-<p class="lead">Montei com o Claude e outras ferramentas uma rotina de ProdOps: a operação que sustenta o trabalho de produto. A IA reúne e prepara; eu confiro, decido e publico.</p>
-<div class="dois demo">
-<div>
-<ul class="lista">
-<li><b>Rotina de produto.</b> Reuniões viram atas, decisões, demandas, roadmap e reports semanais.</li>
-<li><b>Vídeos.</b> Demonstrações e vídeos institucionais, do roteiro à edição.</li>
-<li><b>Apresentações dinâmicas.</b> Páginas interativas e slides animados para clientes e diretoria.</li>
-<li><b>Materiais executivos.</b> Resumos de uma página, visão do ano e casos de negócio.</li>
-<li><b>Reports dinâmicos.</b> Quem decide muda a premissa e vê o efeito na hora, como neste exemplo.</li>
+<p>Montei com o Claude e outras ferramentas uma rotina de ProdOps, a operação que sustenta o trabalho de produto. A IA reúne e prepara; eu confiro, decido e publico.</p>
+<ul class="passos">
+<li><b>Rotina de produto.</b> Reuniões viram atas, demandas, roadmap e reports.</li>
+<li><b>Vídeos.</b> Demonstrações e institucionais, do roteiro à edição.</li>
+<li><b>Apresentações dinâmicas.</b> Slides animados, como este site.</li>
+<li><b>Materiais executivos.</b> Resumos de uma página e casos de negócio.</li>
+<li><b>Reports dinâmicos.</b> Mude a premissa e veja o efeito na hora.</li>
 </ul>
 </div>
-<div class="report">
+<div class="p report">
 <h3>O que cabe na próxima entrega?</h3>
 <label for="cap">Capacidade do time: <output id="capv" for="cap">24</output> pontos</label>
 <input id="cap" type="range" min="8" max="50" value="24">
-<ol id="itens" aria-live="polite"></ol>
-<p class="saldo"><b id="val"></b> do valor entregue com <b id="uso"></b> pontos</p>
+<ol id="itens"></ol>
+<p class="saldo" aria-live="polite"><b id="val"></b> do valor entregue com <b id="uso"></b> pontos</p>
 <p class="mini">Dados fictícios. A ordem vem do valor por ponto de esforço.</p>
-</div>
-</div>
-<p class="mini">Este site também foi feito assim: direção e decisões minhas, construção com o Claude.</p>
 </div>
 </section>
 
-<section class="band" id="pesquisa">
-<div class="dentro">
-<h2>Da ciência de dados à decisão de negócio</h2>
-<p class="lead">Minha pesquisa começou no dado e no algoritmo. Hoje ela trata de como empresas decidem o que construir e onde investir.</p>
-<ol class="pesq">
-<li><h3>Dados de saúde</h3>
-<p>Classificação de subtipos de câncer de mama com aprendizado de máquina.</p>
-<p><a href="https://doi.org/10.1007/978-3-032-00137-5_15">Capítulo na Springer</a><a href="https://doi.org/10.18576/amis/190408">Artigo em periódico, 2025</a></p></li>
-<li class="premio"><h3>Engenharia de dados para energia</h3>
-<p>Plataforma que une dados públicos de energia renovável. Recebeu o Best Paper Award na BigDaCi 2026.</p>
-<p><a href="https://github.com/leonardocjr/data-lakehouse-renewable-energy">Código do projeto</a></p></li>
-<li><h3>Sistemas inteligentes</h3>
-<p>Comparação de processadores para detectar objetos em vídeo em tempo real e um assistente para automação de casas.</p>
-<p><a href="https://github.com/leonardocjr/intelligent-home-automation-assistant">Código do assistente</a></p></li>
-<li><h3>Investimentos</h3>
-<p>Teste de estratégias de investimento com dados históricos e análise fundamentalista.</p></li>
-<li class="agora"><h3>Decisão em sistemas produtivos</h3>
-<p>Pesquisa atual: como a IA muda a gestão de produtos, da descoberta à entrega, e apoia a alocação de recursos e o retorno financeiro.</p></li>
-</ol>
+<section class="s larga" id="trajetoria" data-cor="claro" data-cap="Trajetória">
+<div class="t"><h2>Estudo e trabalho sempre andaram juntos</h2></div>
+<div class="p mapa" id="mapa"></div>
+</section>
 
-<h3 class="sub">Formação</h3>
-<dl class="form">
-<div><dt>Mestrando em Engenharia de Produção</dt><dd>UTFPR, novo, em andamento</dd></div>
-<div><dt>Pós-graduação em Finanças</dt><dd>USP/Esalq, em andamento</dd></div>
+<section class="s larga" id="pesquisa" data-cor="petroleo" data-cap="Pesquisa">
+<div class="t"><h2>Minha pesquisa foi do dado à decisão de negócio</h2></div>
+<ol class="p pesq">
+<li><h3>Dados de saúde</h3><p>Classificação de subtipos de câncer de mama com aprendizado de máquina.</p><p><a href="https://doi.org/10.1007/978-3-032-00137-5_15">Capítulo na Springer</a> <a href="https://doi.org/10.18576/amis/190408">Artigo de 2025</a></p></li>
+<li><h3>Dados de energia</h3><p>Plataforma com dados públicos de energia renovável. <strong>Best Paper Award na BigDaCi 2026.</strong></p><p><a href="https://github.com/leonardocjr/data-lakehouse-renewable-energy">Código do projeto</a></p></li>
+<li><h3>Sistemas inteligentes</h3><p>Detecção de objetos em vídeo em tempo real e um assistente para automação de casas.</p><p><a href="https://github.com/leonardocjr/intelligent-home-automation-assistant">Código do assistente</a></p></li>
+<li><h3>Investimentos</h3><p>Teste de estratégias com dados históricos e análise fundamentalista.</p></li>
+<li class="agora"><h3>Decisão em sistemas produtivos</h3><p>Pesquisa atual: como a IA muda a gestão de produtos e apoia a alocação de recursos e o retorno financeiro.</p></li>
+</ol>
+</section>
+
+<section class="s larga" id="formacao" data-cor="claro" data-cap="Formação">
+<div class="t"><h2>Aprendo sozinho e sempre volto para a sala de aula</h2></div>
+<dl class="p form">
+<div class="novo"><dt>Mestrando em Engenharia de Produção</dt><dd>UTFPR, novo, em andamento</dd></div>
+<div class="novo"><dt>Pós-graduação em Finanças</dt><dd>USP/Esalq, em andamento</dd></div>
 <div><dt>Mestre em Informática</dt><dd>Instituto Politécnico de Bragança, Portugal, 2026</dd></div>
 <div><dt>Engenheiro de Computação</dt><dd>Universidade Tecnológica Federal do Paraná, 2026</dd></div>
 <div><dt>Machine Learning for Data Science</dt><dd>Programa intensivo, Universidad de La Laguna, Espanha</dd></div>
 <div><dt>Certified Scrum Product Owner</dt><dd>Scrum Alliance, 2025</dd></div>
 </dl>
+</section>
+
+<section class="s" id="contato" data-cor="vinho" data-cap="Contato">
+<div class="t">
+<h2>Começou com uma conversa. Vamos ter a próxima?</h2>
+<p class="lead">Se você tem uma operação complexa ou uma ideia de produto, me chame.</p>
+<p class="acoes"><a class="bt" href="https://www.linkedin.com/in/leonardo-cjr/">Conversar no LinkedIn</a><a class="bt vaz" href="https://github.com/leonardocjr">Ver projetos no GitHub</a><a class="bt vaz" href="leonardo-canuto-resumo.pdf">Baixar o resumo em PDF</a></p>
+<p class="mini">Resultados obtidos com os times das empresas em que trabalhei e trabalho. Site pessoal de Leonardo Canuto, 2026.</p>
 </div>
+<figure class="p"><div class="campo" data-tipo="balao"></div></figure>
 </section>
 </main>
 
-<footer class="band vinho" id="contato">
-<div class="dentro">
-<h2>Tem uma operação complexa ou uma ideia de produto? Vamos conversar</h2>
-<p class="acoes"><a class="bt" href="https://www.linkedin.com/in/leonardo-cjr/">Conversar no LinkedIn</a><a class="bt vaz" href="https://github.com/leonardocjr">Ver projetos no GitHub</a></p>
-<p class="mini">Resultados obtidos com os times das empresas em que trabalhei e trabalho. Site pessoal de Leonardo Canuto, 2026.</p>
+<button class="mais" id="mais" type="button" hidden>Ver mais abaixo</button>
+<div class="barra" role="group" aria-label="Controle dos slides">
+<button id="toca" type="button" aria-pressed="false" aria-label="Passar os slides sozinho"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="play" d="M8 5l11 7-11 7z"/><path class="pausa" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+<div class="trilho" id="trilho" aria-hidden="true"></div>
+<span class="conta" id="conta"></span>
+<button id="volta" type="button" aria-label="Slide anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button id="vai" type="button" aria-label="Próximo slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
 </div>
-</footer>
-<script src="site.js"></script>
+<p class="so-leitor" id="aviso" aria-live="polite"></p>
+<script src="historia.js"></script>
 </body>
 </html>
