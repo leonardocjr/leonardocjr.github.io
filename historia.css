@@ -140,7 +140,7 @@ input[type=range]{width:100%;height:44px;accent-color:#0d6670;cursor:pointer;mar
 @keyframes pisca{0%,94%,100%{transform:none}97%{transform:scaleY(.08)}}
 
 /* tela larga ou celular deitado: texto e imagem lado a lado */
-@media(min-width:860px),(min-width:600px) and (orientation:landscape){
+@media(min-width:860px),(min-width:600px) and (orientation:landscape),(min-width:680px) and (max-height:900px){
 .s:not(.larga){grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,4.5vw,84px);align-items:center}
 .js .s:not(.larga),.js .s:has(.report),.js .s:has(.conversa){grid-template-rows:minmax(min-content,1fr);align-content:stretch}
 .js .s:not(.larga) .t{align-self:center;padding-block:8px}
@@ -176,7 +176,7 @@ h1{font-size:27px}h2{font-size:24px}.lead{font-size:16px}
 .barra button{width:40px;height:40px}
 .pesq,.js .pesq{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
-@media(max-width:859px) and (orientation:portrait),(max-width:599px){
+@media(max-width:679px) and (orientation:portrait),(max-width:859px) and (min-height:901px),(max-width:599px){
 .js #teste .t{display:contents}
 .js #teste{grid-template-rows:auto auto minmax(270px,1fr) auto;gap:12px}
 .js #teste .t>*{margin:0;grid-row:auto}
@@ -184,6 +184,18 @@ h1{font-size:27px}h2{font-size:24px}.lead{font-size:16px}
 .js #teste .passos{grid-row:4}
 }
 @media(max-width:480px){.conta{display:none}.trilho{gap:3px}h1{font-size:clamp(28px,8.4vw,36px)}.t>*+*{margin-top:11px}.js #inicio .t .acoes{margin-top:18px}#inicio .bt{padding:0 13px;font-size:15.5px}.acoes{gap:10px}}
+
+/* janela ou celular baixo, em pé */
+@media(max-width:679px) and (max-height:620px) and (orientation:portrait){
+:root{--topo:50px;--pe:56px}
+body{font-size:15.5px;line-height:1.42}
+h1{font-size:26px}h2{font-size:23px}h3{font-size:17px}
+.lead{font-size:16px}.n b{font-size:40px}.n span{font-size:17px}figcaption{font-size:14px}
+.t>*+*{margin-top:8px}.js #inicio .t .acoes{margin-top:12px}
+.bt{min-height:44px}.abre{min-height:40px}
+.js .s{grid-template-rows:auto minmax(150px,1fr);gap:12px;padding-block:8px 10px}
+.barra button{width:42px;height:42px}
+}
 
 /* menu lateral fixo */
 @media(min-width:1100px) and (min-height:600px){
@@ -209,7 +221,7 @@ h1{font-size:min(4.3vw,82px)}h2{font-size:min(3.2vw,64px)}
 .pesq h3{font-size:23px}.form dt{font-size:26px}
 #momentos a{font-size:18px}
 }
-@media(min-width:600px) and (max-width:859px) and (orientation:portrait){
+@media(min-width:600px) and (max-width:859px) and (min-height:1000px){
 body{font-size:20px}
 h1{font-size:50px}h2{font-size:41px}h3{font-size:24px}
 .lead{font-size:22px}.n b{font-size:84px}.n span{font-size:25px}
