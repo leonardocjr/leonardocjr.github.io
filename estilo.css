@@ -35,9 +35,30 @@ a{color:inherit;text-underline-offset:3px}
 .fala{padding-block:clamp(28px,5vw,80px);align-self:center}
 .hero img{display:block;width:100%;height:auto}
 
-.numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--vin);color:#fff;padding:30px max(5vw,18px);gap:28px}
-.numeros b{display:block;font-size:clamp(30px,3.4vw,46px);font-weight:800;line-height:1.05;letter-spacing:-.02em}
-.numeros span{display:block;font-size:15.5px;line-height:1.4;margin-top:6px;max-width:17em}
+.vinho .lead,.petroleo .lead{max-width:44em}
+.fases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,3.4vw,52px);margin-top:44px}
+.fases>div{border-top:2px solid #ffffff80;padding-top:16px}
+.fases h3{color:var(--rosa)}
+.num{display:block;font-size:clamp(31px,3.2vw,43px);font-weight:800;line-height:1.05;letter-spacing:-.02em;margin-top:14px}
+.fases p{margin-top:8px}
+.fases svg{display:block;width:100%;height:auto;margin-top:18px}
+.fases .apoio{font-size:16px;line-height:1.45;color:var(--rosa);margin-top:16px}
+.blocos{display:flex;gap:5px;margin-top:18px}
+.blocos i{flex:1;height:38px;border-radius:2px;border:1.5px solid #ffffff80}
+.blocos .on{background:var(--rosa);border-color:var(--rosa)}
+.claras>div{border-color:var(--vin)}
+.claras h3{color:var(--vin)}
+.claras .num{font-size:clamp(28px,2.7vw,36px)}
+.quem{font-size:15.5px;margin-top:36px;opacity:.92}
+.passos{list-style:none;padding:0}
+.passos li{border-top:1px solid #ffffff4d;padding-block:16px}
+.passos li:first-child{border:0;padding-top:0}
+.prod .passos h3{font-size:21px}
+.passos p{margin-top:4px!important}
+.pontos{margin-top:32px}
+.fina{padding-top:0}
+.fina .dois{margin-top:28px}
+.fina .dois p{margin-top:8px}
 
 .mapa{margin-top:40px}
 .anos,.lin{display:grid;grid-template-columns:300px minmax(0,1fr);gap:0 24px}
@@ -57,12 +78,12 @@ a{color:inherit;text-underline-offset:3px}
 
 .petroleo{background:var(--pet);color:#fff}
 .prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(28px,5vw,80px);align-items:center;border-top:1px solid #ffffff4d;padding-top:40px;margin-top:48px}
+.prod.sem{border:0;padding-top:0;align-items:start}
 .prod h3{font-size:clamp(24px,2.3vw,30px)}
 .prod p{margin-top:12px;max-width:36em}
 .prod .tipo{margin-top:4px;color:var(--rosa);font-weight:600}
-.prod .quem{font-size:15.5px;color:#e2f0f1}
 .prod svg{display:block;width:100%;height:auto}
-.prod figcaption{font-size:15px;color:#e2f0f1;margin-top:12px}
+.prod figcaption{font-size:15px;color:#ffe3dc;margin-top:12px}
 .barras>div{display:grid;grid-template-columns:72px minmax(0,1fr);align-items:center;gap:12px;margin-bottom:12px;font-weight:600}
 .barras i{display:flex;align-items:center;justify-content:flex-end;padding-right:16px;height:72px;font-style:normal;font-weight:800;font-size:30px;background:#ffffff40;border-radius:0 4px 4px 0}
 .barras .on{background:var(--rosa);color:var(--ink)}
@@ -76,9 +97,6 @@ a{color:inherit;text-underline-offset:3px}
 .lista li{border-top:1px solid var(--lin);padding-block:14px}
 .dois h3+.lista{margin-top:14px}
 .lista b{font-weight:800}
-#lideranca .lista b{display:block;font-size:22px;line-height:1.25;color:var(--vin)}
-.faixa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:14px clamp(28px,5vw,80px);background:var(--rosa);padding:clamp(24px,3.4vw,44px);margin-top:44px}
-.faixa h3{font-size:24px}
 
 .rosa{background:var(--rosa)}
 .rosa .lista li{border-color:#e9bfb4}
@@ -108,8 +126,8 @@ input[type=range]{width:100%;height:44px;accent-color:var(--pet);cursor:pointer;
 .form dd{color:var(--mut);font-size:16px}
 
 .vinho{background:var(--vin);color:#fff}
-.vinho .bt{background:#fff;color:var(--vin);border-color:#fff}
-.vinho .vaz{background:none;color:#fff}
+footer .bt{background:#fff;color:var(--vin);border-color:#fff}
+footer .vaz{background:none;color:#fff}
 .vinho .mini{color:#ffe3dc;margin-top:40px}
 
 @media(max-width:960px){
@@ -120,9 +138,8 @@ input[type=range]{width:100%;height:44px;accent-color:var(--pet);cursor:pointer;
 @media(max-width:700px){
 .topo nav{gap:16px;overflow-x:auto;scrollbar-width:none;font-size:15px;white-space:nowrap}
 .topo .nome{display:none}
-.hero .dentro,.prod,.dois,.faixa,.form{grid-template-columns:minmax(0,1fr)}
+.hero .dentro,.prod,.dois,.fases,.form{grid-template-columns:minmax(0,1fr)}
 .hero .dentro{gap:0}.fala{padding-block:26px 12px}
-.numeros{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}
 .anos,.lin{grid-template-columns:minmax(0,1fr);gap:6px}
 .anos>span{display:none}
 .trilha{height:20px}

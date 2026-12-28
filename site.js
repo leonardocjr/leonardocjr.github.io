@@ -11,7 +11,7 @@ const passos = [
   ['Mestrado em Informática', 'Bragança, Portugal, 2025 a 2026', 2025.6, 2026.56, 'est', 0],
   ['Produtos, IA e inovação para governo', 'Digix, desde 2026', 2026.1, FIM, '', 1],
   ['Pós em Finanças', 'USP/Esalq, desde 2026', 2026.7, FIM, 'est', 1],
-  ['Mestrado em Engenharia de Produção', 'Novo', 2026.95, FIM, 'est', 1],
+  ['Mestrado em Engenharia de Produção', 'UTFPR, novo', 2026.95, FIM, 'est', 1],
 ];
 const pct = v => (v / (FIM - INI) * 100).toFixed(2) + '%';
 const mapa = document.getElementById('mapa');
