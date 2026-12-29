@@ -83,7 +83,7 @@ slides.forEach((s, i) => {
   const c = caps.find(c => c.nome === s.dataset.cap);
   c ? c.ate = i : caps.push({ nome: s.dataset.cap, de: i, ate: i });
   s.inert = true;
-  [...s.querySelectorAll('.t>*,figcaption,.placar li,.placar h3,.par h3,.cols p,.blocos>div,.report,.degraus>li,.chave')]
+  [...s.querySelectorAll('.t>*,figcaption,.placar li,.placar h3,.par h3,.duo h3,.duo h4,.duo>div>p,.duo li,.resto li,.cols p,.blocos>div,.report,.degraus>li,.chave')]
     .forEach((e, n) => { e.classList.add('e'); e.style.setProperty('--i', Math.min(n, 9)); });
 });
 $('momentos').innerHTML = caps.map(c => `<li><a href="#${slides[c.de].id}">${c.nome}</a></li>`).join('');
