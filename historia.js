@@ -4,25 +4,25 @@ const palco = $('palco'), slides = [...document.querySelectorAll('.s')], corpo =
 const calmo = matchMedia('(prefers-reduced-motion:reduce)');
 let atual = -1;
 
-// ---------- Trajetória: [título, descrição, início, fim, 'est' = graduação, continua hoje]
-const INI = 2019, FIM = 2027.4;
+// ---------- Trajetória: [título, descrição, início, fim, 'est' = formação, continua hoje]
+const INI = 2022, FIM = 2027.2;
 const passos = [
-  ['Bot de conversa no Discord', 'Projeto próprio, 2019', 2019.3, 2019.9, '', 0],
   ['Engenharia de Computação', 'UTFPR, 2022 a 2026', 2022.17, 2026.56, 'est', 0],
   ['Consultoria em transformação digital', 'AutoU, 2023 a 2024', 2023.8, 2024.33, '', 0],
   ['Consultoria em dados e inovação', 'BIX Tecnologia, 2024', 2024.33, 2025, '', 0],
   ['Product Owner em saúde e varejo', 'Pedbot, 2025', 2025, 2026, '', 0],
+  ['Mestrado em Informática', 'Bragança, Portugal, 2025 a 2026', 2025.6, 2026.56, 'est', 0],
   ['Produtos, IA e inovação para governo', 'Digix, desde 2026', 2026.1, FIM, '', 1],
 ];
 const pct = v => (v / (FIM - INI) * 100).toFixed(2) + '%';
 $('mapa').style.setProperty('--ano', pct(1));
 $('mapa').innerHTML =
   '<div class="lin anos" aria-hidden="true"><span></span><div>' +
-  Array.from({ length: 8 }, (_, i) => `<span style="left:${pct(i)}">${INI + i}</span>`).join('') + '</div></div>' +
+  Array.from({ length: 6 }, (_, i) => `<span style="left:${pct(i)}">${INI + i}</span>`).join('') + '</div></div>' +
   passos.map(([t, d, a, b, c, s], l) =>
     `<div class="lin"><div><b>${t}</b><small>${d}</small></div><div class="trilha" aria-hidden="true"><i class="${c}${s ? ' seg' : ''}" style="--l:${l};left:${pct(a - INI)};width:${pct(b - a)}"></i></div></div>`
   ).join('') +
-  '<p class="chave"><span><i></i>Trabalho e projetos</span><span><i class="est"></i>Graduação</span></p>';
+  '<p class="chave"><span><i></i>Trabalho</span><span><i class="est"></i>Formação</span></p>';
 
 // ---------- Exemplo de report, com dados fictícios: [item, esforço, valor]
 const itens = [
@@ -83,7 +83,7 @@ slides.forEach((s, i) => {
   const c = caps.find(c => c.nome === s.dataset.cap);
   c ? c.ate = i : caps.push({ nome: s.dataset.cap, de: i, ate: i });
   s.inert = true;
-  [...s.querySelectorAll('.t>*,figcaption,.placar li,.placar h3,.par h3,.cols p,.blocos>div,.report,.degraus li,.base,.chave')]
+  [...s.querySelectorAll('.t>*,figcaption,.placar li,.placar h3,.par h3,.cols p,.blocos>div,.report,.degraus>li,.chave')]
     .forEach((e, n) => { e.classList.add('e'); e.style.setProperty('--i', Math.min(n, 9)); });
 });
 $('momentos').innerHTML = caps.map(c => `<li><a href="#${slides[c.de].id}">${c.nome}</a></li>`).join('');

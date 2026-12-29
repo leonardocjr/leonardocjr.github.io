@@ -70,13 +70,14 @@ figcaption{font-size:15px;line-height:1.4}
 .blocos p{margin-top:6px;max-width:34em}
 /* formação em degraus */
 .degraus{display:grid;gap:18px}
-.degraus li{border-top:5px solid var(--ant);padding-top:12px}
-.degraus li:nth-child(2){border-color:#ffb8a8}.degraus li:nth-child(3){border-color:#ffe3dc}
+.degraus>li{border-top:5px solid var(--ant);padding-top:12px}
+.degraus>li:nth-child(2){border-color:#ffb8a8}.degraus>li:nth-child(3){border-color:#ffe3dc}
 .degraus h3{font-size:clamp(20px,1.8vw,30px);text-wrap:balance}
 .degraus p{margin-top:8px;line-height:1.42}
-.degraus a{display:inline-block;margin-right:14px}
 .degraus .onde{font-weight:600;margin-top:4px}
-.base{margin-top:22px;border-top:1px solid var(--lin);padding-top:12px}
+.degraus ul+.onde{margin-top:14px}
+.degraus ul li{margin-top:5px;padding-left:14px;border-left:2px solid var(--lin);line-height:1.35}
+.tese{font-weight:800;font-size:clamp(19px,1.55vw,27px);line-height:1.25!important;color:var(--sup);margin-top:14px!important}
 .report{background:#fff;color:var(--ink);border-radius:6px;padding:clamp(18px,2vw,30px);align-self:center}
 .report label{display:block;margin-top:8px}
 .report output{font-weight:800}
@@ -111,6 +112,7 @@ input[type=range]{width:100%;height:44px;accent-color:#0d6670;cursor:pointer;mar
 .js .report,.js .mapa,.js .larga .p{display:block}
 .js .larga,.js .s:has(.report),.js .s:has(.blocos),.js .s:has(.barras){grid-template-rows:auto auto;align-content:start}
 .js .larga .p{padding-bottom:8px}
+.js .larga .degraus{display:grid;gap:26px}
 
 .js .lado{display:flex;position:absolute;z-index:4;inset:0 0 auto 0;height:var(--topo);align-items:center;justify-content:space-between;padding-inline:var(--g)}
 .nome{font-weight:800;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
@@ -164,7 +166,7 @@ input[type=range]{width:100%;height:44px;accent-color:#0d6670;cursor:pointer;mar
 .retrato{padding-bottom:0!important}
 .placar,.js .larga .placar{display:grid;grid-template-columns:2.15fr 1fr;gap:28px clamp(28px,3.4vw,64px)}
 .placar section+section ul{grid-template-columns:1fr}
-.degraus{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,48px)}
+.degraus,.js .larga .degraus{display:grid;grid-template-columns:1.55fr 1fr 1.15fr;gap:clamp(20px,2.6vw,48px)}
 .lin{grid-template-columns:minmax(230px,310px) minmax(0,1fr);padding-block:clamp(2px,.7vh,8px)}
 .lin b{font-size:16px}.lin small{font-size:13.5px}
 .trilha{height:22px;background:repeating-linear-gradient(90deg,var(--lin) 0 1px,transparent 1px var(--ano))}
