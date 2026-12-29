@@ -59,7 +59,7 @@ figcaption{font-size:15px;line-height:1.4}
 .b.novo i,.novo .col i{background:var(--dot)}
 .b.novo b,.novo .col b{color:var(--sup)}
 /* colunas */
-.cols{flex:1;min-height:240px;display:grid;grid-template:minmax(0,1fr) auto/repeat(2,minmax(0,1fr));gap:10px clamp(16px,3vw,48px)}
+.cols{flex:1 0 auto;min-height:220px;display:grid;grid-template:minmax(0,1fr) auto/repeat(2,minmax(0,1fr));gap:10px clamp(16px,3vw,48px)}
 .cols>div{display:contents}
 .col{grid-row:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-end}
 .col i{flex:none;height:calc((100% - 64px)*var(--v)/100);background:var(--ant);border-radius:4px 4px 0 0}
@@ -190,7 +190,7 @@ h1{font-size:27px}h2{font-size:24px}.lead{font-size:16px}
 }
 @media(max-width:679px) and (orientation:portrait),(max-width:859px) and (min-height:901px),(max-width:599px){
 .js #farmacias .t{display:contents}
-.js #farmacias{grid-template-rows:auto auto minmax(250px,1fr) auto;gap:12px}
+.js #farmacias{grid-template-rows:auto auto minmax(min-content,1fr) auto;gap:12px}
 .js #farmacias .t>*{margin:0}
 .js #farmacias .p{grid-row:3}
 .js #farmacias .resto{grid-row:4}
