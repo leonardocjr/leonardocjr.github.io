@@ -5,7 +5,7 @@ Site em [leonardocjr.github.io](https://leonardocjr.github.io/): uma história g
 Cada envio para a branch `main` publica o site automaticamente pelo GitHub Pages.
 
 - `index.html`: textos dos slides
-- `historia.js`: navegação, pontos animados, trajetória e exemplo de report
+- `historia.js`: navegação, transições, trajetória e exemplo de report
 - `historia.css`: visual
 - `resumo/`: resumo executivo em uma página A4, origem de `leonardo-canuto-resumo.pdf`
 - `lp/`: versão anterior do site, em página única
