@@ -84,10 +84,9 @@ figcaption{font-size:15px;line-height:1.4}
 .degraus>li:nth-child(2){border-color:#ffb8a8}.degraus>li:nth-child(3){border-color:#ffe3dc}
 .degraus h3{font-size:clamp(20px,1.8vw,30px);text-wrap:balance}
 .degraus p{margin-top:8px;line-height:1.42}
-.degraus .onde{font-weight:600;margin-top:4px}
-.base{line-height:1.7;margin-top:clamp(20px,3.4vh,36px);border-top:1px solid var(--lin);padding-top:12px}
-.base a{display:inline-block;margin:0 12px 0 0}
-.tese{font-weight:800;font-size:clamp(19px,1.55vw,27px);line-height:1.25!important;color:var(--sup);margin-top:14px!important}
+.degraus .onde{font-weight:600;margin-top:12px}
+.base{margin-top:clamp(20px,3.4vh,36px);border-top:1px solid var(--lin);padding-top:12px}
+.tese{font-weight:800;font-size:clamp(19px,1.55vw,27px);line-height:1.25;color:var(--sup);text-wrap:balance}
 .report{background:#fff;color:var(--ink);border-radius:6px;padding:clamp(18px,2vw,30px);align-self:center}
 .report label{display:block;margin-top:8px}
 .report output{font-weight:800}
@@ -177,7 +176,8 @@ input[type=range]{width:100%;height:44px;accent-color:#0d6670;cursor:pointer;mar
 .placar,.js .larga .placar{display:grid;grid-template-columns:2.15fr 1fr;gap:28px clamp(28px,3.4vw,64px)}
 .placar section+section ul{grid-template-columns:1fr}
 .duo,.js .larga .duo{grid-template-columns:1.45fr 1fr;gap:clamp(28px,3.4vw,64px)}
-.degraus{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,48px)}
+.degraus{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,2.6vw,48px)}
+.degraus>li{display:grid;grid-row:span 3;grid-template-rows:subgrid;align-content:start}
 .lin{grid-template-columns:minmax(230px,310px) minmax(0,1fr);padding-block:clamp(2px,.7vh,8px)}
 .lin b{font-size:16px}.lin small{font-size:13.5px}
 .trilha{height:22px;background:repeating-linear-gradient(90deg,var(--lin) 0 1px,transparent 1px var(--ano))}

@@ -11,8 +11,8 @@ const passos = [
   ['Consultor em transformação digital', 'AutoU, 2023 a 2024', 2023.8, 2024.33, '', 0],
   ['Consultor em dados e inovação', 'BIX Tecnologia, 2024', 2024.33, 2025, '', 0],
   ['Product Owner em saúde e varejo', 'Pedbot, 2025', 2025, 2026, '', 0],
-  ['Mestrado em Informática', 'Bragança, Portugal, 2025 a 2026', 2025.6, 2026.56, 'est', 0],
-  ['Líder de Produtos e Inovação para o governo', 'Digix, desde 2026', 2026.1, FIM, '', 1],
+  ['Mestrado em Informática', 'Politécnico de Bragança, Portugal, 2025 a 2026', 2025.6, 2026.56, 'est', 0],
+  ['Líder de Produtos e IA para governos', 'Digix, desde 2026', 2026.1, FIM, '', 1],
 ];
 const pct = v => (v / (FIM - INI) * 100).toFixed(2) + '%';
 $('mapa').style.setProperty('--ano', pct(1));
